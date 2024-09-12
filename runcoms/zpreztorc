@@ -54,7 +54,8 @@ zstyle ':prezto:load' pmodule \
   'phpmon' \
   'composer' \
   'doctl' \
-  'pyenv'
+  'pyenv' \
+  'gcloud'
 
 #
 # Autosuggestions
