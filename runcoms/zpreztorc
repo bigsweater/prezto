@@ -51,8 +51,7 @@ zstyle ':prezto:load' pmodule \
   'git' \
   'chezmoi' \
   'phpmon' \
-  'composer' \
-  'doctl'
+  'composer'
 
 #
 # Autosuggestions
