@@ -44,20 +44,15 @@ zstyle ':prezto:load' pmodule \
   'syntax-highlighting' \
   'autosuggestions' \
   'starship' \
-  'jrnl' \
   'fzf' \
   'gpg-local' \
   'dashlane' \
   'aliases' \
   'git' \
   'chezmoi' \
-  'nvm' \
   'phpmon' \
   'composer' \
-  'doctl' \
-  'pyenv' \
-  'gcloud' \
-  'cursor'
+  'doctl'
 
 #
 # Autosuggestions
